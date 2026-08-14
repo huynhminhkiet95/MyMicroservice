@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MyApiGateway/MyApiGateway.csproj" Id="9489c420-0ed4-4023-8add-63c5763118f1" />
+  <Project Path="WebApi1/WebApi1.csproj" />
+  <Project Path="WebApi2/WebApi2.csproj" />
+</Solution>
