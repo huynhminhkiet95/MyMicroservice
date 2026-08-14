@@ -1,0 +1,35 @@
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: dotnet-rest-api
+
+    ports:
+      - "5000:8080"
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_HTTP_PORTS: 8080
+      REDIS_HOST: redis
+
+    depends_on:
+      - redis
+
+
+  redis:
+    image: redis:7-alpine
+
+    container_name: dotnet-redis
+
+    ports:
+      - "6379:6379"
+
+    volumes:
+      - redis_data:/data
+
+
+volumes:
+  redis_data:
