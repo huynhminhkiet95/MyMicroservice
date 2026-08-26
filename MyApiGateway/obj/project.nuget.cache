@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "uvRg+nYNqoE=",
+  "dgSpecHash": "GmkKdBTXXlU=",
   "success": true,
-  "projectFilePath": "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
+  "projectFilePath": "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\kiet.hm\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.1-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.1-preview.1.nupkg.sha512",
     "C:\\Users\\kiet.hm\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",

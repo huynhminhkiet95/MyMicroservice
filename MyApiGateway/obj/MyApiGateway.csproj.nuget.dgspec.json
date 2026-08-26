@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj": {}
+    "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj": {}
   },
   "projects": {
-    "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj": {
+    "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
+        "projectUniqueName": "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
         "projectName": "MyApiGateway",
-        "projectPath": "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
+        "projectPath": "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\MyApiGateway.csproj",
         "packagesPath": "C:\\Users\\kiet.hm\\.nuget\\packages\\",
-        "outputPath": "d:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\obj\\",
+        "outputPath": "D:\\AI\\Learn-AI\\Docker\\dotnet-rest-api\\Microservice\\MyApiGateway\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files\\DevExpress 23.2\\Components\\Offline Packages",

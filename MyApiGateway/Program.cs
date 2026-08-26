@@ -6,8 +6,6 @@ builder.Services.AddReverseProxy()
 
 var app = builder.Build();
 
-app.UseHttpsRedirection();
-
 // Kích hoạt tính năng định tuyến ngược của Gateway
 app.MapReverseProxy();
 
